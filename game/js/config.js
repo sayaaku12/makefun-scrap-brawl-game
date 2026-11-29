@@ -1,0 +1,31 @@
+// Shared tuning constants for SCRAP BRAWL. One place for every number the
+// fighters, the arena and the match flow agree on.
+export const VIEW_W = 1280;
+export const VIEW_H = 720;
+export const GROUND_Y = 600;
+export const ARENA_LEFT = 70;
+export const ARENA_RIGHT = 1210;
+export const STEP = 1 / 60;
+export const ROUND_SECONDS = 60;
+export const MAX_HP = 100;
+export const MAX_METER = 100;
+export const ROUNDS_TO_WIN = 2;
+export const GRAVITY = 0.9;
+export const JUMP_VY = -16.5;
+export const WALK = { bolt: 2.6, spark: 3.6 };
+export const DASH_SPEED = 9.5;
+export const DASH_TICKS = 12;
+export const INTRO_TICKS = 110;
+export const KO_TICKS = 110;
+export const ROUND_END_TICKS = 150;
+export const HITSTOP_LIGHT = 3;
+export const HITSTOP_HEAVY = 7;
+export const CHIP_RATE = 0.2;
+export const METER_ON_HIT = 9;
+export const METER_ON_BLOCK = 4;
+export const ARC_COST = 25;
+export const MAGNET_RANGE = 430;
+export const GRAPPLE_RANGE = 380;
+export const MAGNET_COOLDOWN = 170;
+export const GRAPPLE_COOLDOWN = 170;
+export const STOMP_ARMOR_TICKS = 14;
